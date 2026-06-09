@@ -159,3 +159,4 @@ C:\Users\softsuave\Documents\.Net\test_new\JobApi\obj\Debug\net10.0\refint\JobAp
 C:\Users\softsuave\Documents\.Net\test_new\JobApi\obj\Debug\net10.0\JobApi.pdb
 C:\Users\softsuave\Documents\.Net\test_new\JobApi\obj\Debug\net10.0\JobApi.genruntimeconfig.cache
 C:\Users\softsuave\Documents\.Net\test_new\JobApi\obj\Debug\net10.0\ref\JobApi.dll
+C:\Users\softsuave\Documents\.Net\test_new\JobApi\obj\Debug\net10.0\JobApi.sourcelink.json

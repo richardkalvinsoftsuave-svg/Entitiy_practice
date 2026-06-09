@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using JobApi.Data;
+using JobApi.Settings;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -19,6 +20,8 @@ builder.Services.AddCors(options =>
 });
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.Configure<MySettings>(
+    builder.Configuration.GetSection("MySettings"));
 
 var app = builder.Build();
 
